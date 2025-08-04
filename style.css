@@ -1,0 +1,108 @@
+html, body{
+    margin: 0;
+    padding: 0;
+    
+}
+* {
+    margin: 0;
+    padding: 3px;
+    box-sizing: border-box;
+}
+
+body {
+    
+}
+.main-card{
+    /* border: 1px solid black; */
+    width: 800px;
+    height: 700vh;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: white;
+    font-primary: 'Source Sans 3', sans-serif;
+    
+}
+.main-para{
+    font-primary: 'Source Sans 3', sans-serif;
+    color: gray;
+    font-size: 14px;
+    border-bottom: 1px solid lightgray;
+    display: flex;
+    justify-content: space-between;
+}
+.main-text{
+    font-size: 17px;
+    line-height: 1.7;      
+    text-align: justify;   
+    color: black;
+}
+.main-text1{
+    font-size: 17px;
+    padding: 20px;
+    line-height: 1.1;
+    font-style: italic;
+    background-color: rgb(241, 241, 241);
+    border-radius: 20px;
+}
+.main-text2{
+    padding: 10px;
+    font-size: 17px;
+}
+.html-intro{
+    color: rgb(222, 112, 16);
+}
+.hello-head{
+    font-family: "Nunito", sans-serif;
+
+}
+.hello-p{
+    font-size: 17px;
+    line-height: 1.4;
+}
+.hello-code{
+    font-size: 17px;
+}
+.why-html{
+    
+}
+.why-head{
+    font-family: "Nunito", sans-serif;
+}
+.why-p{
+    font-size: 17px;
+}
+.why-list{
+    padding: 20px;
+    font-size: 17px;
+    line-height: 1.5;
+}
+.get-html{
+    
+}
+.get-head{
+    font-family: "Nunito", sans-serif;
+}
+.get-p{
+    line-height: 1.5;
+    font-size: 17px;
+}
+.get-basic{
+    font-family: "Nunito", sans-serif;
+}
+.get-basic-p{
+    font-size: 17px;
+    line-height: 1.5;
+}
+.get-ul{
+    padding: 18px;
+    font-size: 18px;
+    line-height: 1.3;
+}
+.beg-html{
+    font-family: "Nunito", sans-serif;
+
+}
+.beg-p{
+    font-size: 18px;
+    line-height: 1.5;
+}
